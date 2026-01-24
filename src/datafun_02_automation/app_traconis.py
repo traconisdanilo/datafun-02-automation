@@ -1,6 +1,6 @@
-"""app_yourname.py - Project script.
+"""app_case.py - Project script (example).
 
-Author: Your Name or Alias
+Author: Danilo Traconis
 Date: 2026-01
 
 Practice key Python skills:
@@ -17,20 +17,10 @@ Practice key Python skills:
 - standard Python entry point pattern (if __name__ == "__main__":)
 
 OBS:
-  This is your file to practice and customize.
-  Find the TODO comments, and as you complete each task, remove the TODO note.
-  TODO: Make all your files start with your name or alias in the filename
+  Don't edit this file - it should remain a working example.
 
-TODO: Change the Author line of the docstring above to your name or alias.
-
-TODO: RENAME this file from app_yourname.py to something
-      that includes your name or alias, e.g., app_stellar_analytics.py.
-
-TODO: Update the opening line of the docstring above to match the new file name.
-
-TODO: Update the associated `uv run python` command in the README.md file.
+REQ: All my files start with `case` in the filename to identify them as mine.
 """
-
 
 # === DECLARE IMPORTS (BRING IN FREE CODE) ===
 
@@ -46,7 +36,7 @@ from datafun_toolkit.logger import get_logger, log_header
 
 LOG: logging.Logger = get_logger("P02", level="DEBUG")
 
-# === DECLARE SOME GLOBAL VARIABLES ===
+# === DECLARE GLOBAL CONSTANTS ===
 
 # Find the current working directory (cwd) using pathlib.
 # Use UPPER_SNAKE_CASE for constant names.
@@ -54,15 +44,6 @@ LOG: logging.Logger = get_logger("P02", level="DEBUG")
 
 ROOT_DIR: Final[Path] = Path.cwd()
 
-REGIONS: Final[list[str]] = [
-    "North America",
-    "South America",
-    "Europe",
-    "Asia",
-    "Africa",
-    "Oceania",
-    "Middle East",
-]
 
 # === HERE IS A HELPER FUNCTION THAT WRITES A FILE AND LOGS IT ===
 
@@ -85,10 +66,6 @@ def write_text_file(path: Path, content: str) -> None:
 
 
 def create_files_from_numeric_range() -> None:
-    # TODO: Create a file for each year in the range 2023 to 2026 inclusive.
-    # TODO: Change the docstring, variable names, code, and log messages accordingly.
-    # TODO: Change the filename format to start with your name or alias.
-    # TODO: Customize the content of each created file.
     """Create one file per quarter for a given inclusive quarter range.
 
     Arguments: None
@@ -125,10 +102,6 @@ def create_files_from_numeric_range() -> None:
 
 
 def create_files_from_list() -> None:
-    # TODO: Create a file for each item in a list (do not use pets).
-    # TODO: Change the docstring, variable names, code, and log messages accordingly.
-    # TODO: Change the filename format to start with your name or alias.
-    # TODO: Customize the content of each created file.
     """Create files based on a list of pet names.
 
     Arguments: None
@@ -159,10 +132,6 @@ def create_files_from_list() -> None:
 
 
 def create_files_using_list_comprehension() -> None:
-    # TODO: Create a file for each item in a new list you transformed USING A LIST COMPREHENSION (do not use pets).
-    # TODO: Change the docstring, variable names, code, and log messages accordingly.
-    # TODO: Change the filename format to start with your name or alias.
-    # TODO: Customize the content of each created file.
     """Create files by transforming names using list comprehension.
 
     Arguments: None
@@ -202,9 +171,6 @@ def create_files_using_list_comprehension() -> None:
 
 
 def create_files_periodically() -> None:
-    # TODO: Create at least 5 files and less than 25 files with a delay between each creation.
-    # TODO: Change the filename format to start with your name or alias.
-    # TODO: Customize the content of each created file.
     """Create a small number of files with a delay between each creation.
 
     Arguments: None

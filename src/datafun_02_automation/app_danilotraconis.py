@@ -1,6 +1,6 @@
-"""app_case.py - Project script (example).
+"""app_danilotraconis.py - Project script.
 
-Author: Denise Case
+Author: Danilo Traconis
 Date: 2026-01
 
 Practice key Python skills:
@@ -17,10 +17,20 @@ Practice key Python skills:
 - standard Python entry point pattern (if __name__ == "__main__":)
 
 OBS:
-  Don't edit this file - it should remain a working example.
+  This is your file to practice and customize.
+  Find the TODO comments, and as you complete each task, remove the TODO note.
+  : Make all your files start with your name or alias in the filename
 
-REQ: All my files start with `case` in the filename to identify them as mine.
+: Change the Author line of the docstring above to your name or alias.
+
+: RENAME this file from app_yourname.py to something
+      that includes your name or alias, e.g., app_stellar_analytics.py.
+
+: Update the opening line of the docstring above to match the new file name.
+
+: Update the associated `uv run python` command in the README.md file.
 """
+
 
 # === DECLARE IMPORTS (BRING IN FREE CODE) ===
 
@@ -36,7 +46,7 @@ from datafun_toolkit.logger import get_logger, log_header
 
 LOG: logging.Logger = get_logger("P02", level="DEBUG")
 
-# === DECLARE GLOBAL CONSTANTS ===
+# === DECLARE SOME GLOBAL VARIABLES ===
 
 # Find the current working directory (cwd) using pathlib.
 # Use UPPER_SNAKE_CASE for constant names.
@@ -44,6 +54,15 @@ LOG: logging.Logger = get_logger("P02", level="DEBUG")
 
 ROOT_DIR: Final[Path] = Path.cwd()
 
+REGIONS: Final[list[str]] = [
+    "North America",
+    "South America",
+    "Europe",
+    "Asia",
+    "Africa",
+    "Oceania",
+    "Middle East",
+]
 
 # === HERE IS A HELPER FUNCTION THAT WRITES A FILE AND LOGS IT ===
 
@@ -66,7 +85,11 @@ def write_text_file(path: Path, content: str) -> None:
 
 
 def create_files_from_numeric_range() -> None:
-    """Create one file per quarter for a given inclusive quarter range.
+    # : Create a file for each year in the range 2023 to 2026 inclusive.
+    # : Change the docstring, variable names, code, and log messages accordingly.
+    # : Change the filename format to start with your name or alias.
+    # : Customize the content of each created file.
+    """Create one file per year for a given inclusive year range.
 
     Arguments: None
 
@@ -76,24 +99,24 @@ def create_files_from_numeric_range() -> None:
     LOG.info("START FUNCTION 1: create_files_from_numeric_range()")
 
     # Define a variable for the start
-    start_quarter: int = 1
+    start_year: int = 2023
     # Define a variable for the end
-    end_quarter: int = 4
+    end_year: int = 2026
 
     # LOG the starting name and value
-    LOG.info(f"Starting quarter: {start_quarter}")
+    LOG.info(f"Starting year: {start_year}")
 
     # LOG the ending name and value
-    LOG.info(f"Ending quarter: {end_quarter}")
+    LOG.info(f"Ending year: {end_year}")
 
     # For each number in the range (add one to the end to be INCLUSIVE)
-    for quarter_number in range(start_quarter, end_quarter + 1):
-        # Define a filename that starts with my name and uses the quarter number
-        filename: str = f"case_quarter_{quarter_number}.txt"
+    for year_number in range(start_year, end_year + 1):
+        # Define a filename that starts with my name and uses the year number
+        filename: str = f"danilotraconis_year_{year_number}.txt"
         # Define the path for my new file
         path: Path = ROOT_DIR / filename
         # Define some content to put in the new file
-        content: str = f"Here is my report for quarter number: {quarter_number}\n"
+        content: str = f"Here is my report for year number: {year_number}\n"
         # Call the provided helper function to write the file and log it
         write_text_file(path, content)
 
@@ -102,7 +125,11 @@ def create_files_from_numeric_range() -> None:
 
 
 def create_files_from_list() -> None:
-    """Create files based on a list of pet names.
+    # : Create a file for each item in a list (do not use pets).
+    # : Change the docstring, variable names, code, and log messages accordingly.
+    # : Change the filename format to start with your name or alias.
+    # : Customize the content of each created file.
+    """Create files based on a list of math names.
 
     Arguments: None
     Returns:  None
@@ -110,20 +137,20 @@ def create_files_from_list() -> None:
     # Log the start of this function
     LOG.info("START FUNCTION 2: create_files_from_list()")
 
-    # Define a pet list
-    pet_list: list[str] = ["dog", "cat", "fish"]
+    # Define a math list
+    math_list: list[str] = ["Algebra", "Calculus", "Complex Analysis", "Geometry"]
 
-    # Log my pet list
-    LOG.info(f"Pet list ={pet_list}")
+    # Log my math list
+    LOG.info(f"math list ={math_list}")
 
-    # For each pet name in the pet list (must have a colon and indentation matters!)
-    for pet_name in pet_list:
-        # Define a filename that starts with my name and uses this pet name
-        filename: str = f"case_{pet_name}.txt"
+    # For each math name in the math list (must have a colon and indentation matters!)
+    for math in math_list:
+        # Define a filename that starts with my name and uses this math name
+        filename: str = f"danilotraconis_{math}.txt"
         # Define the path for my new file
         path: Path = ROOT_DIR / filename
         # Define some content to put in the new file
-        content: str = f"Here is my pet data for pet: '{pet_name}'\n"
+        content: str = f"Here is my data for the math topics: '{math}'\n"
         # Call the provided helper function to write the file and log it
         write_text_file(path, content)
 
@@ -132,6 +159,10 @@ def create_files_from_list() -> None:
 
 
 def create_files_using_list_comprehension() -> None:
+    # TODO: Create a file for each item in a new list you transformed USING A LIST COMPREHENSION (do not use pets).
+    # TODO: Change the docstring, variable names, code, and log messages accordingly.
+    # TODO: Change the filename format to start with your name or alias.
+    # TODO: Customize the content of each created file.
     """Create files by transforming names using list comprehension.
 
     Arguments: None
@@ -144,25 +175,25 @@ def create_files_using_list_comprehension() -> None:
     LOG.info("WHY: They are super compact list transformations.")
     LOG.info("Read it as <do this logic> FOR each <item> IN <list>.")
 
-    # Define my pet list
-    pet_list: list[str] = ["dog", "cat", "fish"]
-    # Log my pet list
-    LOG.info(f"Pet list ={pet_list}")
+    # Define my holidays list
+    holiday_list: list[str] = ["halloween", "christmas", "easter", "thanksgiving"]
+    # Log my holiday list
+    LOG.info(f"holiday list ={holiday_list}")
 
     # Define a prefix (or any other transformation logic)
-    prefix = "favorite_"
+    prefix = "favorite"
 
-    # Use list comprehension syntax to create a new list from the pet list
-    favorite_list: list[str] = [f"{prefix}{name}" for name in pet_list]
+    # Use list comprehension syntax to create a new list from the holiday list
+    favorite_holidays: list[str] = [f"{prefix}_{name}" for name in holiday_list]
 
     # For each favorite name in the new favorite list
-    for favorite in favorite_list:
+    for holiday in favorite_holidays:
         # Define a file name that starts with my name and uses this favorite name
-        filename: str = f"case_{favorite}.txt"
+        filename: str = f"danilotraconis_{holiday}.txt"
         # Define the path for my new file
         path: Path = ROOT_DIR / filename
         # Define some content to put in the new file
-        content: str = f"Here is the special data about my '{favorite}'\n"
+        content: str = f"Here is the special data about my '{holiday}'\n"
         # Call the provided helper function to write the file and log it
         write_text_file(path, content)
 
@@ -171,6 +202,9 @@ def create_files_using_list_comprehension() -> None:
 
 
 def create_files_periodically() -> None:
+    # TODO: Create at least 5 files and less than 25 files with a delay between each creation.
+    # TODO: Change the filename format to start with your name or alias.
+    # TODO: Customize the content of each created file.
     """Create a small number of files with a delay between each creation.
 
     Arguments: None
@@ -183,7 +217,7 @@ def create_files_periodically() -> None:
     # Define wait_seconds: Seconds to wait between file writes.
     wait_seconds: int = 1
     # Define count: How many files to create.
-    count: int = 3
+    count: int = 7
 
     # Log the wait_seconds
     LOG.info(f"Waiting seconds between files: {wait_seconds}")
@@ -197,11 +231,11 @@ def create_files_periodically() -> None:
     while i <= count:
         # Define a filename that starts with my name and uses the counter
         # Use 02d formatting for leading zeros and two digits
-        filename: str = f"case_{i:02d}.txt"
+        filename: str = f"danilotraconis_{i:02d}.txt"
         # Define the path for my new file
         path: Path = ROOT_DIR / filename
         # Define some content to put in the new file
-        content: str = f"If we accidentally make an infinite loop, this will go forever... We're on file count:  {i}\n"
+        content: str = f"One small mistake here... and this process won't ever stop:  {i}\n"
         # Call the provided helper function to write the file and log it
         write_text_file(path, content)
 
