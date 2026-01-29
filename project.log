@@ -735,3 +735,103 @@
 2026-01-23 20:29:33 | INFO | P02 | WROTE file: danilotraconis_07.txt
 2026-01-23 20:29:33 | INFO | P02 | Waiting 1 seconds...
 2026-01-23 20:29:34 | INFO | P02 | END main()
+2026-01-23 21:33:04 | INFO | P02 | === RUN START ===
+2026-01-23 21:33:04 | INFO | P02 | project=Automation: Creating Files with Repetition Patterns
+2026-01-23 21:33:04 | INFO | P02 | repo_dir=datafun-02-automation
+2026-01-23 21:33:04 | INFO | P02 | python=3.14.2
+2026-01-23 21:33:04 | INFO | P02 | os=Windows 11
+2026-01-23 21:33:04 | INFO | P02 | shell=powershell
+2026-01-23 21:33:04 | INFO | P02 | cwd=.
+2026-01-23 21:33:04 | INFO | P02 | github_actions=False
+2026-01-23 21:33:04 | INFO | P02 | START main()
+2026-01-23 21:33:04 | INFO | P02 | START FUNCTION 1: create_files_from_numeric_range()
+2026-01-23 21:33:04 | INFO | P02 | Starting year: 2023
+2026-01-23 21:33:04 | INFO | P02 | Ending year: 2026
+2026-01-23 21:33:04 | INFO | P02 | WROTE file: danilotraconis_year_2023.txt
+2026-01-23 21:33:04 | INFO | P02 | WROTE file: danilotraconis_year_2024.txt
+2026-01-23 21:33:04 | INFO | P02 | WROTE file: danilotraconis_year_2025.txt
+2026-01-23 21:33:04 | INFO | P02 | WROTE file: danilotraconis_year_2026.txt
+2026-01-23 21:33:04 | INFO | P02 | START FUNCTION 2: create_files_from_list()
+2026-01-23 21:33:04 | INFO | P02 | math list =['Algebra', 'Calculus', 'Complex Analysis', 'Geometry']
+2026-01-23 21:33:04 | INFO | P02 | WROTE file: danilotraconis_Algebra.txt
+2026-01-23 21:33:04 | INFO | P02 | WROTE file: danilotraconis_Calculus.txt
+2026-01-23 21:33:04 | INFO | P02 | WROTE file: danilotraconis_Complex Analysis.txt
+2026-01-23 21:33:04 | INFO | P02 | WROTE file: danilotraconis_Geometry.txt
+2026-01-23 21:33:04 | INFO | P02 | START FUNCTION 3: create_files_using_list_comprehension()
+2026-01-23 21:33:04 | INFO | P02 | WHY: Use list comprehension to TRANSFORM a list into a new list.
+2026-01-23 21:33:04 | INFO | P02 | WHY: They are super compact list transformations.
+2026-01-23 21:33:04 | INFO | P02 | Read it as <do this logic> FOR each <item> IN <list>.
+2026-01-23 21:33:04 | INFO | P02 | holiday list =['halloween', 'christmas', 'easter', 'thanksgiving']
+2026-01-23 21:33:04 | INFO | P02 | WROTE file: danilotraconis_favorite_halloween.txt
+2026-01-23 21:33:04 | INFO | P02 | WROTE file: danilotraconis_favorite_christmas.txt
+2026-01-23 21:33:04 | INFO | P02 | WROTE file: danilotraconis_favorite_easter.txt
+2026-01-23 21:33:04 | INFO | P02 | WROTE file: danilotraconis_favorite_thanksgiving.txt
+2026-01-23 21:33:04 | INFO | P02 | START FUNCTION 4: create_files_periodically()
+2026-01-23 21:33:04 | INFO | P02 | WHY: Use while loop for REPETITIVE tasks with a WAIT or DELAY.
+2026-01-23 21:33:04 | INFO | P02 | Waiting seconds between files: 1
+2026-01-23 21:33:04 | INFO | P02 | Number of files to create: 7
+2026-01-23 21:33:04 | INFO | P02 | WROTE file: danilotraconis_01.txt
+2026-01-23 21:33:04 | INFO | P02 | Waiting 1 seconds...
+2026-01-23 21:33:05 | INFO | P02 | WROTE file: danilotraconis_02.txt
+2026-01-23 21:33:05 | INFO | P02 | Waiting 1 seconds...
+2026-01-23 21:33:06 | INFO | P02 | WROTE file: danilotraconis_03.txt
+2026-01-23 21:33:06 | INFO | P02 | Waiting 1 seconds...
+2026-01-23 21:33:07 | INFO | P02 | WROTE file: danilotraconis_04.txt
+2026-01-23 21:33:07 | INFO | P02 | Waiting 1 seconds...
+2026-01-23 21:33:08 | INFO | P02 | WROTE file: danilotraconis_05.txt
+2026-01-23 21:33:08 | INFO | P02 | Waiting 1 seconds...
+2026-01-23 21:33:09 | INFO | P02 | WROTE file: danilotraconis_06.txt
+2026-01-23 21:33:09 | INFO | P02 | Waiting 1 seconds...
+2026-01-23 21:33:10 | INFO | P02 | WROTE file: danilotraconis_07.txt
+2026-01-23 21:33:10 | INFO | P02 | Waiting 1 seconds...
+2026-01-23 21:33:11 | INFO | P02 | END main()
+2026-01-28 22:55:51 | INFO | P02 | === RUN START ===
+2026-01-28 22:55:51 | INFO | P02 | project=Automation: Creating Files with Repetition Patterns
+2026-01-28 22:55:51 | INFO | P02 | repo_dir=datafun-02-automation
+2026-01-28 22:55:51 | INFO | P02 | python=3.14.2
+2026-01-28 22:55:51 | INFO | P02 | os=Windows 11
+2026-01-28 22:55:51 | INFO | P02 | shell=powershell
+2026-01-28 22:55:51 | INFO | P02 | cwd=.
+2026-01-28 22:55:51 | INFO | P02 | github_actions=False
+2026-01-28 22:55:51 | INFO | P02 | START main()
+2026-01-28 22:55:51 | INFO | P02 | START FUNCTION 1: create_files_from_numeric_range()
+2026-01-28 22:55:51 | INFO | P02 | Starting year: 2023
+2026-01-28 22:55:51 | INFO | P02 | Ending year: 2026
+2026-01-28 22:55:51 | INFO | P02 | WROTE file: danilotraconis_year_2023.txt
+2026-01-28 22:55:51 | INFO | P02 | WROTE file: danilotraconis_year_2024.txt
+2026-01-28 22:55:51 | INFO | P02 | WROTE file: danilotraconis_year_2025.txt
+2026-01-28 22:55:51 | INFO | P02 | WROTE file: danilotraconis_year_2026.txt
+2026-01-28 22:55:51 | INFO | P02 | START FUNCTION 2: create_files_from_list()
+2026-01-28 22:55:51 | INFO | P02 | math list =['Algebra', 'Calculus', 'Complex Analysis', 'Geometry']
+2026-01-28 22:55:51 | INFO | P02 | WROTE file: danilotraconis_Algebra.txt
+2026-01-28 22:55:51 | INFO | P02 | WROTE file: danilotraconis_Calculus.txt
+2026-01-28 22:55:51 | INFO | P02 | WROTE file: danilotraconis_Complex Analysis.txt
+2026-01-28 22:55:51 | INFO | P02 | WROTE file: danilotraconis_Geometry.txt
+2026-01-28 22:55:51 | INFO | P02 | START FUNCTION 3: create_files_using_list_comprehension()
+2026-01-28 22:55:51 | INFO | P02 | WHY: Use list comprehension to TRANSFORM a list into a new list.
+2026-01-28 22:55:51 | INFO | P02 | WHY: They are super compact list transformations.
+2026-01-28 22:55:51 | INFO | P02 | Read it as <do this logic> FOR each <item> IN <list>.
+2026-01-28 22:55:51 | INFO | P02 | holiday list =['halloween', 'christmas', 'easter', 'thanksgiving']
+2026-01-28 22:55:51 | INFO | P02 | WROTE file: danilotraconis_favorite_halloween.txt
+2026-01-28 22:55:51 | INFO | P02 | WROTE file: danilotraconis_favorite_christmas.txt
+2026-01-28 22:55:51 | INFO | P02 | WROTE file: danilotraconis_favorite_easter.txt
+2026-01-28 22:55:51 | INFO | P02 | WROTE file: danilotraconis_favorite_thanksgiving.txt
+2026-01-28 22:55:51 | INFO | P02 | START FUNCTION 4: create_files_periodically()
+2026-01-28 22:55:51 | INFO | P02 | WHY: Use while loop for REPETITIVE tasks with a WAIT or DELAY.
+2026-01-28 22:55:51 | INFO | P02 | Waiting seconds between files: 1
+2026-01-28 22:55:51 | INFO | P02 | Number of files to create: 7
+2026-01-28 22:55:51 | INFO | P02 | WROTE file: danilotraconis_01.txt
+2026-01-28 22:55:51 | INFO | P02 | Waiting 1 seconds...
+2026-01-28 22:55:52 | INFO | P02 | WROTE file: danilotraconis_02.txt
+2026-01-28 22:55:52 | INFO | P02 | Waiting 1 seconds...
+2026-01-28 22:55:53 | INFO | P02 | WROTE file: danilotraconis_03.txt
+2026-01-28 22:55:53 | INFO | P02 | Waiting 1 seconds...
+2026-01-28 22:55:54 | INFO | P02 | WROTE file: danilotraconis_04.txt
+2026-01-28 22:55:54 | INFO | P02 | Waiting 1 seconds...
+2026-01-28 22:55:55 | INFO | P02 | WROTE file: danilotraconis_05.txt
+2026-01-28 22:55:55 | INFO | P02 | Waiting 1 seconds...
+2026-01-28 22:55:56 | INFO | P02 | WROTE file: danilotraconis_06.txt
+2026-01-28 22:55:56 | INFO | P02 | Waiting 1 seconds...
+2026-01-28 22:55:57 | INFO | P02 | WROTE file: danilotraconis_07.txt
+2026-01-28 22:55:57 | INFO | P02 | Waiting 1 seconds...
+2026-01-28 22:55:58 | INFO | P02 | END main()
